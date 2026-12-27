@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/fndri/.github/main/profile/banner.svg" width="100%" alt="fndri. Small Mac menu bar apps that do one job well.">
+<img src="https://raw.githubusercontent.com/fndri/.github/main/profile/banner.svg" width="100%" alt="fndri.">
 
 <br>
 
